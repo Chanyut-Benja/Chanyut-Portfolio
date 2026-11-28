@@ -24,8 +24,12 @@ CV/
 ├── robots.txt                              # Search engine crawler directives
 ├── assets/
 │   ├── Chanyut_Benjapalakorn_CV.pdf        # Downloadable PDF resume
-│   ├── matchwork-preview.png               # MatchWork project screenshot
-│   ├── easydorm-preview.png                # EasyDorm project screenshot
+│   ├── matchwork-preview.png               # MatchWork v2 Candidate Swipe Deck screenshot
+│   ├── matchwork-recruiter.png             # MatchWork v2 Recruiter Discovery screenshot
+│   ├── matchwork-admin.png                 # MatchWork v2 Admin Analytics Dashboard screenshot
+│   ├── easydorm-preview.png                # EasyDorm Upgrade Student Home screenshot
+│   ├── easydorm-billing.png                # EasyDorm Upgrade Billing & Payment screenshot
+│   ├── easydorm-admin.png                  # EasyDorm Upgrade Admin OPS Console screenshot
 │   └── og-preview.png                      # 1200x630 Open Graph social sharing preview card
 └── README.md
 ```

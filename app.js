@@ -14,64 +14,84 @@
     matchwork: {
       id: 'matchwork',
       indexLabel: '01 / 03',
-      year: '2025',
+      year: '2026',
       roleBadge: 'Full-Stack Engineering',
       badgeClass: 'badge-blue',
       imageSrc: './assets/matchwork-preview.png',
-      imageAlt: 'MatchWork Candidate Job Matching Dashboard UI',
-      bannerKicker: 'FULL-STACK WEB APPLICATION • MVC & AUTOMATED TESTING',
+      imageAlt: 'MatchWork v2 — Candidate Swipe Deck & Weighted Skill Matching UI',
+      images: [
+        {
+          src: './assets/matchwork-preview.png',
+          alt: 'MatchWork v2 — Candidate Discover Swipe Deck with 88% Match Score and Weighted Skill Tags',
+          caption: 'Candidate Discover: Swipe Deck & Tag-Weighted Compatibility Score'
+        },
+        {
+          src: './assets/matchwork-recruiter.png',
+          alt: 'MatchWork v2 — Recruiter Candidate Discovery Feed with Weighted Skill Tags and Filters',
+          caption: 'Recruiter Discover: Candidate Ranking, Filters & Mutual-Interest Matching'
+        },
+        {
+          src: './assets/matchwork-admin.png',
+          alt: 'MatchWork v2 — Admin Console with KPI Cards, Recharts BarChart & PieChart Analytics',
+          caption: 'Admin Console: Recharts Analytics Dashboard & Platform Governance'
+        }
+      ],
+      bannerKicker: 'FULL-STACK WEB APP • REACT 19, SOCKET.IO & DOCKER',
       bannerSummary:
-        'A skill-tag job matching web platform featuring JWT authentication, normalized relational database design, and automated Unit/API test suites powered by Jest.',
-      title: 'MatchWork — Job Matching Platform',
-      subtitle: 'Skill-Tag Job Matching Platform with MVC Architecture & RESTful APIs',
+        'A Tinder-inspired dual-sided job & candidate matching platform featuring a weighted skill-tag scoring engine, JWT-authenticated Socket.io real-time chat, Recharts admin analytics, and Dockerized deployment.',
+      title: 'MatchWork — Job & Candidate Matching Platform',
+      subtitle: 'Tinder-Inspired Dual-Sided Matching Platform with Real-Time Chat & Role-Based Analytics',
       facts: [
-        { label: 'Role', value: 'Full-Stack / Backend Dev' },
-        { label: 'Architecture', value: 'MVC + RESTful API' },
-        { label: 'Quality Assurance', value: 'Unit & API Tests (Jest)' }
+        { label: 'Role', value: 'Full-Stack Developer' },
+        { label: 'Architecture', value: 'React 19 + Node.js + Socket.io' },
+        { label: 'DevOps & QA', value: 'Docker + Jest (5 Suites)' }
       ],
       problem:
-        'Tech job seekers and recent graduates often struggle to discover openings aligned with their specific technical stack, while recruiters spend excessive time manually screening applications without a transparent, skill-weighted matching score.',
-      archHeading: 'System Architecture & Backend Engineering',
+        'Conventional job boards suffer from low signal-to-noise ratios and slow, opaque feedback loops—candidates apply without knowing how closely their skills fit, while recruiters spend hours manually screening mismatched resumes.',
+      archHeading: 'System Architecture & Full-Stack Engineering',
       architectureIntro:
-        'Engineered the backend using a clean Model-View-Controller (MVC) pattern to decouple business logic from data access layers, paired with a deterministic tag-matching algorithm that scores candidate-to-role compatibility.',
+        'Built a dual-sided, interaction-driven platform pairing a React 19 + Tailwind CSS v4 SPA with an Express.js REST API, JWT-authenticated Socket.io WebSockets, and Sequelize ORM supporting MySQL 8.0, PostgreSQL, and an automatic in-memory fallback.',
       flowSteps: [
         {
-          tag: 'STEP 01 • DATABASE SCHEMA',
-          title: 'Relational DB Modeling (MySQL)',
-          desc: 'Designed normalized Users, Jobs, Skills, and many-to-many junction tables to support fast, indexed skill-tag matching queries.'
+          tag: 'STEP 01 • DATA MODELING (SEQUELIZE)',
+          title: 'Relational Schema & Multi-DB Support',
+          desc: 'Modeled 9 normalized tables (users, candidate_profiles, job_postings, tags, interactions, connections, messages) with Sequelize ORM supporting MySQL 8.0, PostgreSQL, and an in-memory fallback.'
         },
         {
-          tag: 'STEP 02 • AUTH & SECURITY',
-          title: 'JWT Authentication & RBAC',
-          desc: 'Implemented stateless JSON Web Token (JWT) authentication, password hashing, and role-based middleware separating candidates and employers.'
+          tag: 'STEP 02 • WEIGHTED MATCHING',
+          title: 'Tag-Weighted Compatibility Engine',
+          desc: 'Calculated real-time % Match Scores from weighted skill tags (0.0–1.0), work-style alignment, and experience level across both Candidate and Recruiter swipe decks.'
         },
         {
-          tag: 'STEP 03 • MATCHING ENGINE',
-          title: 'RESTful API & MVC Controllers',
-          desc: 'Built modular endpoints to compute skill-match percentages, rank recommended positions, and track application lifecycles.'
+          tag: 'STEP 03 • REAL-TIME & RBAC',
+          title: 'JWT Auth, Account Switcher & Socket.io',
+          desc: 'Implemented bcryptjs + JWT role-based access control (Candidate, Company, Admin), an instant Demo Account Switcher, and room-scoped Socket.io chat unlocked on mutual matches.'
         },
         {
-          tag: 'STEP 04 • AUTOMATED TESTING',
-          title: 'Unit & Integration Testing (Jest)',
-          desc: 'Authored automated Jest test suites covering authentication flows, input validation, and API endpoints to prevent regressions.'
+          tag: 'STEP 04 • ANALYTICS & DEVOPS',
+          title: 'Admin Dashboard, Docker & Jest QA',
+          desc: 'Built a Recharts Admin Console for skill demand and interaction analytics, containerized the full stack via multi-stage Docker Compose, and verified core flows with 5 Jest test suites & oxlint.'
         }
       ],
       highlights: [
-        'Structured codebase into clear MVC layers (Routes, Controllers, Services, Models) for long-term maintainability and team scalability.',
-        'Standardized RESTful API responses with consistent HTTP status codes, payload validation, and centralized error handling.',
-        'Designed ER diagrams and optimized SQL JOIN queries to calculate real-time candidate skill-match percentages.',
-        'Verified core business rules and edge cases using automated Unit and API integration tests in Jest.'
+        'Engineered a Tinder-style Swipe Deck (Like / Save / Pass with keyboard shortcuts & undo) that quantifies candidate-job compatibility upfront via weighted skill tags.',
+        'Built mutual-interest connection unlocking with JWT-authenticated Socket.io WebSocket rooms and persistent message history.',
+        'Developed an Admin Console featuring Recharts BarChart/PieChart analytics, global skill-tag governance, and job posting moderation.',
+        'Containerized the single-port production build (Express serving Vite/React dist) alongside MySQL 8.0 using multi-stage Dockerfile and Docker Compose, backed by 5 Jest test suites.'
       ],
       techStack: [
+        'React 19',
+        'Vite 8',
+        'Tailwind CSS v4',
         'Node.js',
         'Express.js',
-        'MySQL',
-        'RESTful APIs',
-        'JWT Auth',
-        'MVC Architecture',
-        'Jest',
-        'HTML/CSS/JS',
-        'Git/GitHub'
+        'Socket.io',
+        'Sequelize ORM',
+        'MySQL 8.0 / PostgreSQL',
+        'Recharts',
+        'JWT & bcryptjs',
+        'Docker Compose',
+        'Jest'
       ],
       githubUrl: 'https://github.com/Chanyut-Benja/MatchWork-Prototype'
     },
@@ -79,63 +99,80 @@
     easydorm: {
       id: 'easydorm',
       indexLabel: '02 / 03',
-      year: '2025',
+      year: '2026',
       roleBadge: 'Product Design & Web',
       badgeClass: 'badge-cyan',
       imageSrc: './assets/easydorm-preview.png',
-      imageAlt: 'EasyDorm Smart Dormitory Resident Dashboard UI',
-      bannerKicker: 'END-TO-END PRODUCT DESIGN • RESPONSIVE WEB PROTOTYPE',
+      imageAlt: 'EasyDorm Upgrade — Student Home Dashboard & Announcements UI',
+      images: [
+        {
+          src: './assets/easydorm-preview.png',
+          alt: 'EasyDorm Upgrade — Student Home Dashboard with Balance Summary, Quick Actions & Dormitory Announcements',
+          caption: 'Student Home: Balance Summary, Quick Actions & Dormitory Announcements'
+        },
+        {
+          src: './assets/easydorm-billing.png',
+          alt: 'EasyDorm Upgrade — Billing & Payment Screen with Water/Electricity Breakdown',
+          caption: 'Billing & Payment: Water/Electricity Breakdown & PromptPay QR Flow'
+        },
+        {
+          src: './assets/easydorm-admin.png',
+          alt: 'EasyDorm Upgrade — Admin Console (Easy Dorm OPS) with KPI Cards & Slip Verification Queue',
+          caption: 'Admin Console (Easy Dorm OPS): KPIs, Slip Verification & Maintenance Queue'
+        }
+      ],
+      bannerKicker: 'END-TO-END PRODUCT DESIGN • REACT 19 & iOS HIG WEB APP',
       bannerSummary:
-        'A smart dormitory management platform connecting residents and property managers with utility bill alerts, live maintenance tracking, and mobile virtual keycard access.',
+        'An interactive, responsive dormitory management web application evolved from an iOS Human Interface Guidelines (HIG) Figma case study—uniting resident billing, PromptPay QR payments, maintenance tracking, and a live Admin OPS console.',
       title: 'EasyDorm — Smart Dormitory System',
-      subtitle: 'Smart Dormitory Management UX/UI & Responsive Web Application',
+      subtitle: 'iOS HIG Product Design & React Interactive Dormitory Management Platform',
       facts: [
-        { label: 'Role', value: 'UX/UI & Frontend Dev' },
-        { label: 'Platform', value: 'Responsive PC & Mobile' },
-        { label: 'Core Deliverables', value: 'Figma + Web Prototype' }
+        { label: 'Role', value: 'Product Designer & Frontend Dev' },
+        { label: 'Platform', value: 'Adaptive Desktop & Mobile' },
+        { label: 'Core Deliverables', value: 'Figma (iOS HIG) + React 19 App' }
       ],
       problem:
-        'Many student dormitories still rely on paper slips or fragmented group chats for monthly water and electricity bills, making payment history difficult to track, leaving residents in the dark on repair schedules, and causing frequent physical keycard lockouts.',
-      archHeading: 'UX/UI Design Process & Responsive Prototyping',
+        'Traditional dormitory management relies on paper utility slips and fragmented chat channels for repair requests, causing missed billing updates, opaque maintenance progress, and slow manual slip verification.',
+      archHeading: 'UX/UI Design Process & React Implementation',
       architectureIntro:
-        'Applied a User-Centered Design workflow starting from pain-point interviews with university dormitory residents and managers, translating findings into a clear information architecture and an adaptive web prototype for both desktop and mobile.',
+        'Evolved from an iOS Human Interface Guidelines (HIG) case study and usability-tested with student personas, then engineered in React 19 + Tailwind CSS v4 with a live Student/Admin role switcher and Desktop/Mobile viewport toggle.',
       flowSteps: [
         {
-          tag: 'STEP 01 • DISCOVERY',
-          title: 'User Research & Persona Mapping',
-          desc: 'Mapped workflows for two distinct user groups: residents (quick mobile actions) and dorm administrators (multi-room desktop overview).'
+          tag: 'STEP 01 • DISCOVERY & HIG',
+          title: 'User Research & iOS HIG System',
+          desc: 'Mapped dual workflows for residents and dorm admins, applying iOS Human Interface Guidelines for clear visual hierarchy and predictable navigation.'
         },
         {
-          tag: 'STEP 02 • UX ARCHITECTURE',
-          title: 'User Flows & Wireframing',
-          desc: 'Streamlined invoice inspection, payment slip uploads, and maintenance ticket submission into minimal, high-clarity steps.'
+          tag: 'STEP 02 • USABILITY ITERATION',
+          title: 'Post-Evaluation UX Enhancements',
+          desc: 'Added persistent back (<) navigation across sub-screens, a high-contrast Evaluate button directly on completed repair cards, and zero dead-end flows.'
         },
         {
-          tag: 'STEP 03 • UI SYSTEM',
-          title: 'Design System & Virtual Keycard',
-          desc: 'Built a reusable Figma component library and designed a one-tap Virtual Keycard pass accessible directly from the mobile home screen.'
+          tag: 'STEP 03 • STUDENT EXPERIENCE',
+          title: 'Billing, PromptPay QR & Issue Tracking',
+          desc: 'Built utility breakdowns (water/electricity), PromptPay QR & Mobile Banking payment flows with digital receipts, and 5-star maintenance ratings.'
         },
         {
-          tag: 'STEP 04 • WEB PROTOTYPE',
-          title: 'Responsive Web Implementation',
-          desc: 'Developed a responsive web prototype featuring an adaptive multi-column desktop dashboard and thumb-friendly mobile navigation.'
+          tag: 'STEP 04 • ADMIN OPS & ADAPTIVE UI',
+          title: 'Live Role Switcher & Responsive Views',
+          desc: 'Implemented an Admin OPS console for slip approval, repair queue status updates, and announcements, with instant Desktop/Mobile mode switching.'
         }
       ],
       highlights: [
-        'Monthly water and electricity billing dashboard with clear usage breakdowns and instant payment status indicators.',
-        'Step-by-step maintenance ticketing tracker showing live progress from request submission to technician completion.',
-        'Ergonomic Virtual Keycard interface designed around mobile thumb-zones for effortless one-handed building entry.',
-        'Fully responsive layout engineered to transition seamlessly between desktop management views and mobile resident screens.'
+        'Centralized monthly water & electricity billing with PromptPay QR / Mobile Banking flows, countdown timer, and digital payment receipts.',
+        'End-to-end maintenance ticketing (Pending to Success) featuring file attachments and direct 5-star service rating evaluation.',
+        'Live interactive Role Switcher (Student <-> Easy Dorm OPS Admin) with real-time state sync for slip verification, repair status, and announcements.',
+        'Adaptive Desktop sidebar & Mobile drawer layouts built with React 19, Vite 8, Tailwind CSS v4, and Lucide Icons.'
       ],
       techStack: [
-        'Figma',
+        'React 19',
+        'Vite 8',
+        'Tailwind CSS v4',
+        'Figma (iOS HIG)',
         'Product Design',
-        'UX/UI Design',
-        'Design System',
-        'Responsive Web',
-        'HTML5 / CSS3',
-        'JavaScript',
-        'Git/GitHub'
+        'UX/UI & Usability Testing',
+        'Lucide Icons',
+        'Adaptive Responsive UI'
       ],
       githubUrl: 'https://github.com/Chanyut-Benja/EasyDorm-Upgrade'
     },
