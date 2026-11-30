@@ -15,7 +15,7 @@
       id: 'matchwork',
       indexLabel: '01 / 03',
       year: '2026',
-      roleBadge: 'Full-Stack Engineering',
+      roleBadge: 'UI/UX & Frontend Dev',
       badgeClass: 'badge-blue',
       imageSrc: './assets/matchwork-preview.png',
       imageAlt: 'MatchWork v2 — Candidate Swipe Deck & Weighted Skill Matching UI',
@@ -36,48 +36,48 @@
           caption: 'Admin Console: Recharts Analytics Dashboard & Platform Governance'
         }
       ],
-      bannerKicker: 'FULL-STACK WEB APP • REACT 19, SOCKET.IO & DOCKER',
+      bannerKicker: 'UI/UX & FRONTEND • REACT 19, SOCKET.IO & MYSQL',
       bannerSummary:
-        'A Tinder-inspired dual-sided job & candidate matching platform featuring a weighted skill-tag scoring engine, JWT-authenticated Socket.io real-time chat, Recharts admin analytics, and Dockerized deployment.',
+        'A dual-sided job and candidate matching prototype. I designed the skill-tag matching user flow, dashboard screens, and real-time chat UI, then built the React 19 frontend connected to REST APIs and a MySQL database.',
       title: 'MatchWork — Job & Candidate Matching Platform',
-      subtitle: 'Tinder-Inspired Dual-Sided Matching Platform with Real-Time Chat & Role-Based Analytics',
+      subtitle: 'Dual-Sided Job & Candidate Matching Prototype with Skill-Tag Scoring & Real-Time Chat',
       facts: [
-        { label: 'Role', value: 'Full-Stack Developer' },
-        { label: 'Architecture', value: 'React 19 + Node.js + Socket.io' },
-        { label: 'DevOps & QA', value: 'Docker + Jest (5 Suites)' }
+        { label: 'Role', value: 'UI/UX & Frontend Dev' },
+        { label: 'Frontend & API', value: 'React 19 + REST API + Socket.io' },
+        { label: 'Database & QA', value: 'MySQL + Docker + Jest' }
       ],
       problem:
-        'Conventional job boards suffer from low signal-to-noise ratios and slow, opaque feedback loops—candidates apply without knowing how closely their skills fit, while recruiters spend hours manually screening mismatched resumes.',
-      archHeading: 'System Architecture & Full-Stack Engineering',
+        'Job seekers and part-time applicants often struggle to tell which roles match their actual skills, while recruiters waste time screening mismatched profiles without clear skill-fit indicators.',
+      archHeading: 'Design Process & Frontend Integration',
       architectureIntro:
-        'Built a dual-sided, interaction-driven platform pairing a React 19 + Tailwind CSS v4 SPA with an Express.js REST API, JWT-authenticated Socket.io WebSockets, and Sequelize ORM supporting MySQL 8.0, PostgreSQL, and an automatic in-memory fallback.',
+        'Started by mapping the two-sided user flow for candidates and recruiters, then built the React 19 + Tailwind CSS v4 interface connected to an Express.js REST API, Socket.io chat rooms, and a MySQL database.',
       flowSteps: [
         {
-          tag: 'STEP 01 • DATA MODELING (SEQUELIZE)',
-          title: 'Relational Schema & Multi-DB Support',
-          desc: 'Modeled 9 normalized tables (users, candidate_profiles, job_postings, tags, interactions, connections, messages) with Sequelize ORM supporting MySQL 8.0, PostgreSQL, and an in-memory fallback.'
+          tag: 'STEP 01 • USER FLOW & MATCH LOGIC',
+          title: 'Skill-Tag Matching Flow',
+          desc: 'Designed the discovery flow where weighted skill tags (0.0–1.0), work style, and experience level calculate a visible % Match Score on each card before a user decides to apply or pass.'
         },
         {
-          tag: 'STEP 02 • WEIGHTED MATCHING',
-          title: 'Tag-Weighted Compatibility Engine',
-          desc: 'Calculated real-time % Match Scores from weighted skill tags (0.0–1.0), work-style alignment, and experience level across both Candidate and Recruiter swipe decks.'
+          tag: 'STEP 02 • UI DESIGN & SWIPE DECK',
+          title: 'Candidate & Recruiter Interfaces',
+          desc: 'Designed and built the Swipe Deck UI (Like, Save, Pass with keyboard shortcuts and undo) alongside a Recruiter discovery feed with tag filters.'
         },
         {
-          tag: 'STEP 03 • REAL-TIME & RBAC',
-          title: 'JWT Auth, Account Switcher & Socket.io',
-          desc: 'Implemented bcryptjs + JWT role-based access control (Candidate, Company, Admin), an instant Demo Account Switcher, and room-scoped Socket.io chat unlocked on mutual matches.'
+          tag: 'STEP 03 • REAL-TIME CHAT & AUTH',
+          title: 'Socket.io Chat & Role Access',
+          desc: 'Connected JWT-authenticated Socket.io chat rooms that unlock on mutual interest, plus a Demo Account Switcher to test Candidate, Company, and Admin views.'
         },
         {
-          tag: 'STEP 04 • ANALYTICS & DEVOPS',
-          title: 'Admin Dashboard, Docker & Jest QA',
-          desc: 'Built a Recharts Admin Console for skill demand and interaction analytics, containerized the full stack via multi-stage Docker Compose, and verified core flows with 5 Jest test suites & oxlint.'
+          tag: 'STEP 04 • DASHBOARD & DATA',
+          title: 'Admin Console & MySQL Connection',
+          desc: 'Built the Admin dashboard with Recharts charts for skill-tag demand and moderation, backed by Sequelize ORM (MySQL 8.0) and verified with 5 Jest test suites.'
         }
       ],
       highlights: [
-        'Engineered a Tinder-style Swipe Deck (Like / Save / Pass with keyboard shortcuts & undo) that quantifies candidate-job compatibility upfront via weighted skill tags.',
-        'Built mutual-interest connection unlocking with JWT-authenticated Socket.io WebSocket rooms and persistent message history.',
-        'Developed an Admin Console featuring Recharts BarChart/PieChart analytics, global skill-tag governance, and job posting moderation.',
-        'Containerized the single-port production build (Express serving Vite/React dist) alongside MySQL 8.0 using multi-stage Dockerfile and Docker Compose, backed by 5 Jest test suites.'
+        'Designed the dual-sided user flow and Swipe Deck UI that surfaces weighted skill-tag compatibility scores upfront.',
+        'Built responsive React 19 + Tailwind CSS v4 screens for Candidate Discovery, Recruiter Feeds, and the Recharts Admin Dashboard.',
+        'Connected frontend state to Express REST APIs, MySQL (via Sequelize), and JWT-authenticated Socket.io real-time chat.',
+        'Packaged the prototype with Docker Compose and wrote 5 Jest test suites to check core matching and auth flows.'
       ],
       techStack: [
         'React 19',
@@ -121,48 +121,48 @@
           caption: 'Admin Console (Easy Dorm OPS): KPIs, Slip Verification & Maintenance Queue'
         }
       ],
-      bannerKicker: 'END-TO-END PRODUCT DESIGN • REACT 19 & iOS HIG WEB APP',
+      bannerKicker: 'UI/UX CASE STUDY • FIGMA (iOS HIG) & REACT 19 PROTOTYPE',
       bannerSummary:
-        'An interactive, responsive dormitory management web application evolved from an iOS Human Interface Guidelines (HIG) Figma case study—uniting resident billing, PromptPay QR payments, maintenance tracking, and a live Admin OPS console.',
+        'A dormitory management prototype evolved from an iOS HIG Figma case study into a responsive React 19 + Tailwind CSS v4 web app for resident billing, PromptPay QR payments, and maintenance tracking.',
       title: 'EasyDorm — Smart Dormitory System',
-      subtitle: 'iOS HIG Product Design & React Interactive Dormitory Management Platform',
+      subtitle: 'iOS HIG Figma Case Study & Responsive React 19 Web Prototype',
       facts: [
         { label: 'Role', value: 'Product Designer & Frontend Dev' },
-        { label: 'Platform', value: 'Adaptive Desktop & Mobile' },
-        { label: 'Core Deliverables', value: 'Figma (iOS HIG) + React 19 App' }
+        { label: 'Design System', value: 'Figma (iOS HIG)' },
+        { label: 'Frontend Prototype', value: 'React 19 + Tailwind CSS v4' }
       ],
       problem:
-        'Traditional dormitory management relies on paper utility slips and fragmented chat channels for repair requests, causing missed billing updates, opaque maintenance progress, and slow manual slip verification.',
-      archHeading: 'UX/UI Design Process & React Implementation',
+        'Dormitory residents and admins often deal with paper utility bills and scattered chat messages for repair requests, leading to missed due dates, unclear repair status, and slow manual slip checks.',
+      archHeading: 'UX Requirements, Figma Design & React Prototype',
       architectureIntro:
-        'Evolved from an iOS Human Interface Guidelines (HIG) case study and usability-tested with student personas, then engineered in React 19 + Tailwind CSS v4 with a live Student/Admin role switcher and Desktop/Mobile viewport toggle.',
+        'Analyzed UX requirements for both residents and dorm admins, designed the component system in Figma following iOS Human Interface Guidelines (HIG), and built a responsive React 19 + Tailwind CSS v4 web prototype.',
       flowSteps: [
         {
-          tag: 'STEP 01 • DISCOVERY & HIG',
-          title: 'User Research & iOS HIG System',
-          desc: 'Mapped dual workflows for residents and dorm admins, applying iOS Human Interface Guidelines for clear visual hierarchy and predictable navigation.'
+          tag: 'STEP 01 • UX REQUIREMENTS',
+          title: 'Resident & Admin Workflow Analysis',
+          desc: 'Identified key pain points for both roles—checking monthly water/electricity bills, submitting repair tickets with photos, and verifying transfer slips.'
         },
         {
-          tag: 'STEP 02 • USABILITY ITERATION',
-          title: 'Post-Evaluation UX Enhancements',
-          desc: 'Added persistent back (<) navigation across sub-screens, a high-contrast Evaluate button directly on completed repair cards, and zero dead-end flows.'
+          tag: 'STEP 02 • FIGMA & iOS HIG',
+          title: 'UI System & Usability Iteration',
+          desc: 'Designed screens in Figma using iOS HIG spacing, typography, and clear navigation, then added persistent back controls and direct rating buttons after usability review.'
         },
         {
-          tag: 'STEP 03 • STUDENT EXPERIENCE',
-          title: 'Billing, PromptPay QR & Issue Tracking',
-          desc: 'Built utility breakdowns (water/electricity), PromptPay QR & Mobile Banking payment flows with digital receipts, and 5-star maintenance ratings.'
+          tag: 'STEP 03 • STUDENT PROTOTYPE',
+          title: 'Billing, PromptPay QR & Repair Flow',
+          desc: 'Built utility breakdown views, PromptPay QR / Mobile Banking payment screens with digital receipts, and a step-by-step repair status tracker.'
         },
         {
-          tag: 'STEP 04 • ADMIN OPS & ADAPTIVE UI',
-          title: 'Live Role Switcher & Responsive Views',
-          desc: 'Implemented an Admin OPS console for slip approval, repair queue status updates, and announcements, with instant Desktop/Mobile mode switching.'
+          tag: 'STEP 04 • ADMIN & RESPONSIVE UI',
+          title: 'Role Switcher & Adaptive Layout',
+          desc: 'Implemented an Admin OPS view for slip approval and repair queues, plus a live Student/Admin switcher and Desktop/Mobile viewport toggle.'
         }
       ],
       highlights: [
-        'Centralized monthly water & electricity billing with PromptPay QR / Mobile Banking flows, countdown timer, and digital payment receipts.',
-        'End-to-end maintenance ticketing (Pending to Success) featuring file attachments and direct 5-star service rating evaluation.',
-        'Live interactive Role Switcher (Student <-> Easy Dorm OPS Admin) with real-time state sync for slip verification, repair status, and announcements.',
-        'Adaptive Desktop sidebar & Mobile drawer layouts built with React 19, Vite 8, Tailwind CSS v4, and Lucide Icons.'
+        'Analyzed resident and admin UX requirements to simplify monthly utility billing and maintenance reporting into clear task flows.',
+        'Designed reusable UI components and screens in Figma following iOS Human Interface Guidelines (HIG) and iterated after usability checks.',
+        'Built the responsive web prototype in React 19 and Tailwind CSS v4 with adaptive Desktop sidebar and Mobile drawer layouts.',
+        'Implemented interactive PromptPay QR payment flows, repair status tracking, and a live Student/Admin role switcher.'
       ],
       techStack: [
         'React 19',
@@ -202,48 +202,48 @@
           caption: 'Floor 2 Boss Encounter: The Stormcaller & Modular Augment Loadout'
         }
       ],
-      bannerKicker: '2D TOP-DOWN ACTION ROGUE-LITE • UNITY & C# SYSTEMS',
+      bannerKicker: 'TEAM OF 6 • 2D ACTION ROGUE-LITE (UNITY & C#)',
       bannerSummary:
-        'A top-down 2D sci-fi action rogue-lite co-developed in a 6-person team, featuring Hades-inspired modular skill upgrades, multi-floor lab stages, and a persistent skill point tree.',
+        'A 2D top-down sci-fi action rogue-lite built in a Team of 6. I focused on designing the gameplay loop, Hades-style boon upgrade mechanics, and writing C# scripts in Unity for skill progression and combat HUD.',
       title: 'Subject N: Lab Breakout — 2D Action Rogue-lite',
-      subtitle: 'Top-Down 2D Action Rogue-lite with Modular Skill Upgrades & Multi-Floor Progression',
+      subtitle: 'Team of 6 Project • Modular Boon Upgrades, Skill Tree & C# Systems in Unity',
       facts: [
-        { label: 'Role', value: 'Game Systems & UI Dev' },
-        { label: 'Collaboration', value: '6-Person Dev Team' },
+        { label: 'Role', value: 'Game Systems & C# Dev' },
+        { label: 'Team Size', value: 'Team of 6' },
         { label: 'Engine', value: 'Unity Engine (C#)' }
       ],
       problem:
-        'Action games quickly lose replayability when combat builds feel repetitive. Our core challenge was architecting modular C# systems in Unity that support both exciting randomized in-run ability synergies and long-term skill-tree progression while enabling 6 teammates to collaborate cleanly via Git.',
-      archHeading: 'Game Systems Architecture & Team Workflow',
+        'In a 2D action rogue-lite, runs feel repetitive if combat pacing is flat or upgrades only tweak basic numbers. We needed flexible skill and boon mechanics that create varied builds across floors while keeping Unity code easy for a 6-person team to maintain.',
+      archHeading: 'Game Systems Design & C# Implementation',
       architectureIntro:
-        'Designed a data-driven architecture in C# using modular upgrade definitions decoupled from core combat controllers, allowing designers to balance stats and introduce new ability modifiers without rewriting gameplay code.',
+        'Designed modular upgrade and progression systems in Unity using C# and ScriptableObjects, separating skill data from combat controllers so our 6-person team could test and balance runs without breaking shared scenes.',
       flowSteps: [
         {
-          tag: 'STEP 01 • CORE GAME LOOP',
-          title: 'Multi-Floor Lab Progression',
-          desc: 'Structured escalating containment-lab floors with wave encounters, room-clear rewards, and sector boss fights.'
+          tag: 'STEP 01 • GAMEPLAY PACING',
+          title: 'Multi-Floor Lab Loop',
+          desc: 'Structured containment-lab floors with escalating enemy waves, room-clear rewards, and boss fights (The Brute and The Stormcaller).'
         },
         {
-          tag: 'STEP 02 • HADES-STYLE BOONS',
-          title: 'Modular In-Run Upgrade System',
-          desc: 'Engineered randomized post-room augment cards that stack attack, dash, and elemental status effects into unique combat builds.'
+          tag: 'STEP 02 • BOON MECHANICS',
+          title: 'Randomized In-Run Upgrades',
+          desc: 'Designed and scripted Hades-inspired post-room boon cards in C# that modify attacks, dashes, and passive tech effects during each run.'
         },
         {
-          tag: 'STEP 03 • META PROGRESSION',
-          title: 'Skill Point Tree & Stat Persistence',
-          desc: 'Built an interactive skill-point tree graph for permanent stat unlocks, complete with node dependency checks and clear UI feedback.'
+          tag: 'STEP 03 • SKILL PROGRESSION',
+          title: 'Persistent Skill Point Tree & HUD',
+          desc: 'Built the node-based Skill Tree UI and C# unlock logic for permanent stat upgrades, along with combat HUD indicators for HP and active boons.'
         },
         {
-          tag: 'STEP 04 • TEAM WORKFLOW',
-          title: '6-Person Git Collaboration',
-          desc: 'Organized Unity Prefabs, ScriptableObjects, and Scenes modularly to minimize merge conflicts across programmers and artists.'
+          tag: 'STEP 04 • TEAM OF 6 WORKFLOW',
+          title: 'Modular Unity & Git Collaboration',
+          desc: 'Organized ScriptableObjects and Prefabs cleanly across a Team of 6 (programmers and artists) to reduce Git merge conflicts during playtesting.'
         }
       ],
       highlights: [
-        'Developed a Hades-inspired randomized upgrade selection system supporting diverse combat synergies every run.',
-        'Programmed a node-based Skill Point Tree system managing unlock prerequisites and dynamic player stat calculation.',
-        'Implemented multi-floor stage transitions and responsive combat HUD elements for health, cooldowns, and active augments.',
-        'Collaborated across a 6-member team from Game Design Document planning and sprints through iterative playtesting and balancing.'
+        'Co-developed in a Team of 6, taking ownership of core gameplay systems, boon upgrade mechanics, and in-game HUD UI.',
+        'Wrote C# scripts and ScriptableObject data structures in Unity for randomized room-clear boons and stackable combat modifiers.',
+        'Built the persistent Skill Point Tree UI and prerequisite unlock logic to support meta-progression between runs.',
+        'Iterated on combat pacing, boss encounters, and upgrade balance through team playtesting sessions.'
       ],
       techStack: [
         'Unity',
@@ -278,7 +278,7 @@
     }
 
     if (metaThemeColor) {
-      metaThemeColor.setAttribute('content', normalized === 'dark' ? '#070B14' : '#F8FAFC');
+      metaThemeColor.setAttribute('content', normalized === 'dark' ? '#0A0A0A' : '#FAFAFA');
     }
   }
 
