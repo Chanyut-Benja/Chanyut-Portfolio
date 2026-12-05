@@ -93,6 +93,7 @@
         'Docker Compose',
         'Jest'
       ],
+      demoUrl: 'https://matchwork-demo.onrender.com',
       githubUrl: 'https://github.com/Chanyut-Benja/MatchWork-Prototype'
     },
 
@@ -174,6 +175,7 @@
         'Lucide Icons',
         'Adaptive Responsive UI'
       ],
+      demoUrl: 'https://easydorm-upgrade.vercel.app',
       githubUrl: 'https://github.com/Chanyut-Benja/EasyDorm-Upgrade'
     },
 
@@ -424,6 +426,9 @@
   const pdArchIntro = document.getElementById('pd-architecture-intro');
   const pdFlowSteps = document.getElementById('pd-flow-steps');
   const pdShowcase = document.getElementById('pd-showcase');
+  const pdHeaderActions = document.getElementById('pd-header-actions');
+  const pdHeaderDemoBtn = document.getElementById('pd-header-demo-btn');
+  const pdDemoBtn = document.getElementById('pd-demo-btn');
   const pdGithubBtn = document.getElementById('pd-github-btn');
 
   let activeProjectId = null;
@@ -531,6 +536,22 @@
     }
 
     if (pdGithubBtn) pdGithubBtn.setAttribute('href', data.githubUrl);
+
+    if (data.demoUrl) {
+      if (pdHeaderActions) pdHeaderActions.hidden = false;
+      if (pdHeaderDemoBtn) pdHeaderDemoBtn.setAttribute('href', data.demoUrl);
+      if (pdDemoBtn) {
+        pdDemoBtn.hidden = false;
+        pdDemoBtn.setAttribute('href', data.demoUrl);
+      }
+    } else {
+      if (pdHeaderActions) pdHeaderActions.hidden = true;
+      if (pdHeaderDemoBtn) pdHeaderDemoBtn.setAttribute('href', '#');
+      if (pdDemoBtn) {
+        pdDemoBtn.hidden = true;
+        pdDemoBtn.setAttribute('href', '#');
+      }
+    }
   }
 
   function runPageTransition(onCovered, skipAnimation) {

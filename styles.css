@@ -1616,6 +1616,37 @@ h1, h2, h3, h4, p {
   background: var(--primary-soft);
 }
 
+.project-demo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  font-weight: 600;
+  color: var(--secondary-text);
+  border: 1px solid var(--secondary-border);
+  background: var(--secondary-soft);
+  transition: all 0.2s ease;
+}
+
+.project-demo-link:hover {
+  color: var(--text-primary);
+  border-color: var(--border-hud-glow);
+  background: var(--bg-hud-surface-hover);
+  transform: translateY(-1px);
+}
+
+.demo-live-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #10b981;
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.8);
+  flex-shrink: 0;
+}
+
 .project-title {
   font-size: 1.15rem;
   font-weight: 700;
@@ -2478,6 +2509,41 @@ body.project-detail-active .side-scroll-indicator {
   padding: 11px 20px;
 }
 
+.pd-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.pd-header-actions[hidden] {
+  display: none;
+}
+
+.pd-footer-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.pd-demo-cta {
+  padding: 11px 20px;
+  border-color: var(--secondary-border);
+  background: var(--secondary-soft);
+  color: var(--secondary-text);
+}
+
+.pd-demo-cta:hover {
+  color: var(--text-primary);
+  border-color: var(--border-hud-glow);
+}
+
+.pd-demo-cta[hidden] {
+  display: none;
+}
+
 /* ==========================================================================
    13. FLOATING TOAST NOTIFICATION
    ========================================================================== */
@@ -2707,13 +2773,15 @@ body.project-detail-active .side-scroll-indicator {
     padding: 22px;
   }
 
-  .pd-footer-nav {
+  .pd-footer-nav,
+  .pd-footer-actions {
     flex-direction: column;
     align-items: stretch;
   }
 
   .pd-nav-btn,
-  .pd-github-cta {
+  .pd-github-cta,
+  .pd-demo-cta {
     justify-content: center;
   }
 
