@@ -1068,4 +1068,91 @@
       revealInOrAboveViewport();
     }
   }
+
+  /* =========================================================
+     8. CV PREVIEW MODAL
+     ========================================================= */
+  const cvModal = document.getElementById('cv-preview-modal');
+  const cvFrame = document.getElementById('cv-preview-frame');
+  const cvCloseBtn = document.getElementById('cv-modal-close');
+  const cvTriggers = document.querySelectorAll('[data-cv-preview]');
+  let lastCvTrigger = null;
+  let cvCloseTimer = null;
+
+  if (cvFrame) {
+    cvFrame.addEventListener('load', function () {
+      cvFrame.dataset.loaded = 'true';
+      if (cvModal) cvModal.classList.remove('is-loading');
+    });
+  }
+
+  function openCvModal(trigger) {
+    if (!cvModal) return;
+    if (cvCloseTimer) {
+      clearTimeout(cvCloseTimer);
+      cvCloseTimer = null;
+    }
+    lastCvTrigger = trigger || document.activeElement;
+    if (cvFrame && !cvFrame.getAttribute('src')) {
+      cvModal.classList.add('is-loading');
+      cvFrame.setAttribute('src', './assets/Chanyut_Benjapalakorn_CV.pdf#view=FitH');
+    }
+    cvModal.hidden = false;
+    cvModal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+
+    if (prefersReducedMotion) {
+      cvModal.classList.add('is-open');
+    } else {
+      requestAnimationFrame(function () {
+        requestAnimationFrame(function () {
+          cvModal.classList.add('is-open');
+        });
+      });
+    }
+
+    if (cvCloseBtn) cvCloseBtn.focus();
+  }
+
+  function closeCvModal() {
+    if (!cvModal || cvModal.hidden) return;
+    cvModal.classList.remove('is-open');
+    cvModal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+
+    const hideDelay = prefersReducedMotion ? 0 : 280;
+    cvCloseTimer = setTimeout(function () {
+      cvModal.hidden = true;
+      cvCloseTimer = null;
+    }, hideDelay);
+
+    if (lastCvTrigger && typeof lastCvTrigger.focus === 'function') {
+      lastCvTrigger.focus();
+    }
+  }
+
+  cvTriggers.forEach(function (btn) {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+      openCvModal(btn);
+    });
+  });
+
+  if (cvCloseBtn) {
+    cvCloseBtn.addEventListener('click', closeCvModal);
+  }
+
+  if (cvModal) {
+    cvModal.addEventListener('click', function (e) {
+      if (e.target.hasAttribute('data-cv-close')) {
+        closeCvModal();
+      }
+    });
+  }
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && cvModal && !cvModal.hidden) {
+      closeCvModal();
+    }
+  });
 })();
