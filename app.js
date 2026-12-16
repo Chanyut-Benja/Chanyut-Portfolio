@@ -11,256 +11,250 @@
      1. DEEP-DIVE CASE STUDY DATA FOR ALL 3 FEATURED PROJECTS
      ======================================================================== */
   const PROJECTS_DATA = {
-    matchwork: {
-      id: 'matchwork',
+    easydorm: {
+      id: 'easydorm',
       indexLabel: '01 / 03',
-      year: '2026',
-      roleBadge: 'UI/UX & Frontend Dev',
-      badgeClass: 'badge-blue',
-      imageSrc: './assets/matchwork-preview.png',
-      imageAlt: 'MatchWork v2 — Candidate Swipe Deck & Weighted Skill Matching UI',
+      year: '2025',
+      roleBadge: 'UX/UI & Frontend Dev',
+      badgeClass: 'badge-cyan',
+      imageSrc: './assets/easydorm-preview.png',
+      imageAlt: 'EasyDorm — Student Home Dashboard & Announcements UI',
       images: [
         {
-          src: './assets/matchwork-preview.png',
-          alt: 'MatchWork v2 — Candidate Discover Swipe Deck with 88% Match Score and Weighted Skill Tags',
-          caption: 'Candidate Discover: Swipe Deck & Tag-Weighted Compatibility Score'
+          src: './assets/easydorm-preview.png',
+          alt: 'EasyDorm — Student Home Dashboard with Balance Summary, Quick Actions & Dormitory Announcements',
+          caption: 'Student Home: Balance Summary, Quick Actions & Dormitory Announcements'
         },
         {
-          src: './assets/matchwork-recruiter.png',
-          alt: 'MatchWork v2 — Recruiter Candidate Discovery Feed with Weighted Skill Tags and Filters',
-          caption: 'Recruiter Discover: Candidate Ranking, Filters & Mutual-Interest Matching'
+          src: './assets/easydorm-billing.png',
+          alt: 'EasyDorm — Billing & Payment Screen with Water/Electricity Breakdown and PromptPay QR',
+          caption: 'Billing & Payment: Itemized PromptPay QR Utility Billing & Digital Receipts'
         },
         {
-          src: './assets/matchwork-admin.png',
-          alt: 'MatchWork v2 — Admin Console with KPI Cards, Recharts BarChart & PieChart Analytics',
-          caption: 'Admin Console: Recharts Analytics Dashboard & Platform Governance'
+          src: './assets/easydorm-admin.png',
+          alt: 'EasyDorm — Admin Console with KPI Cards, Payment Slip Verification & Maintenance Queue',
+          caption: 'Admin Console: Payment Slip Verification & Maintenance Ticketing Dashboard'
         }
       ],
-      bannerKicker: 'UI/UX & FRONTEND • REACT 19, SOCKET.IO & MYSQL',
+      bannerKicker: 'UX/UI & FRONTEND • REACT 19, VITE, TAILWIND CSS 4 & CONTEXT API',
       bannerSummary:
-        'A dual-sided job and candidate matching prototype. I designed the skill-tag matching user flow, dashboard screens, and real-time chat UI, then built the React 19 frontend connected to REST APIs and a MySQL database.',
-      title: 'MatchWork — Job & Candidate Matching Platform',
-      subtitle: 'Dual-Sided Job & Candidate Matching Prototype with Skill-Tag Scoring & Real-Time Chat',
+        'A responsive dormitory management web application translated from a Human Interface Design case study into a 17-screen React 19 + Tailwind CSS 4 app with live desktop/mobile viewport switching and role-based resident and admin workflows.',
+      title: 'EasyDorm — Responsive Dormitory Management & UX/UI Web Application',
+      subtitle: '17-Screen Responsive UX/UI Case Study & React 19 Prototype with Live Role & Viewport Switching',
       facts: [
-        { label: 'Role', value: 'UI/UX & Frontend Dev' },
-        { label: 'Frontend & API', value: 'React 19 + REST API + Socket.io' },
-        { label: 'Database & QA', value: 'MySQL + Docker + Jest' }
+        { label: 'Role', value: 'UX/UI & Frontend Dev' },
+        { label: 'Architecture', value: 'React 19 + Vite + Context API' },
+        { label: 'UX/UI Focus', value: '17 Screens + ViewSwitcher + navStack' }
       ],
       problem:
-        'Job seekers and part-time applicants often struggle to tell which roles match their actual skills, while recruiters waste time screening mismatched profiles without clear skill-fit indicators.',
-      archHeading: 'Design Process & Frontend Integration',
+        'Dormitory residents and admins often deal with paper utility bills and scattered chat messages for repair requests, leading to missed due dates, unclear repair status, and slow manual payment slip checks.',
+      archHeading: 'Human-Centered UX/UI & Dual-Viewport Prototyping',
       architectureIntro:
-        'Started by mapping the two-sided user flow for candidates and recruiters, then built the React 19 + Tailwind CSS v4 interface connected to an Express.js REST API, Socket.io chat rooms, and a MySQL database.',
+        'Translated a Human Interface Design case study into a 17-screen responsive web application built with React 19, Vite, Tailwind CSS 4, and Context API—featuring a live desktop/mobile viewport switcher (ViewSwitcher) and stack-based screen navigation (navStack).',
       flowSteps: [
         {
-          tag: 'STEP 01 • USER FLOW & MATCH LOGIC',
-          title: 'Skill-Tag Matching Flow',
-          desc: 'Designed the discovery flow where weighted skill tags (0.0–1.0), work style, and experience level calculate a visible % Match Score on each card before a user decides to apply or pass.'
+          tag: 'STEP 01 • HUMAN-CENTERED UX/UI',
+          title: 'Resident & Admin User Flows',
+          desc: 'Mapped end-to-end user flows for both residents and dorm admins—covering monthly utility billing, maintenance ticketing, and payment slip verification.'
         },
         {
-          tag: 'STEP 02 • UI DESIGN & SWIPE DECK',
-          title: 'Candidate & Recruiter Interfaces',
-          desc: 'Designed and built the Swipe Deck UI (Like, Save, Pass with keyboard shortcuts and undo) alongside a Recruiter discovery feed with tag filters.'
+          tag: 'STEP 02 • DUAL-VIEWPORT PROTOTYPING',
+          title: 'ViewSwitcher & Stack Navigation',
+          desc: 'Built a 17-screen responsive web app featuring a live desktop/mobile viewport switcher (ViewSwitcher) and stack-based screen navigation (navStack) managed via Context API.'
         },
         {
-          tag: 'STEP 03 • REAL-TIME CHAT & AUTH',
-          title: 'Socket.io Chat & Role Access',
-          desc: 'Connected JWT-authenticated Socket.io chat rooms that unlock on mutual interest, plus a Demo Account Switcher to test Candidate, Company, and Admin views.'
+          tag: 'STEP 03 • BILLING & PAYMENTS',
+          title: 'Itemized PromptPay QR & Receipts',
+          desc: 'Designed and built itemized PromptPay QR utility billing screens, payment slip verification states, and digital receipt tracking.'
         },
         {
-          tag: 'STEP 04 • DASHBOARD & DATA',
-          title: 'Admin Console & MySQL Connection',
-          desc: 'Built the Admin dashboard with Recharts charts for skill-tag demand and moderation, backed by Sequelize ORM (MySQL 8.0) and verified with 5 Jest test suites.'
+          tag: 'STEP 04 • ADMIN & ROLE SWITCHING',
+          title: 'Maintenance Ticketing & Live Role Switch',
+          desc: 'Implemented a maintenance ticketing dashboard and slip review queue with live Resident/Admin role switching for interactive testing.'
         }
       ],
       highlights: [
-        'Designed the dual-sided user flow and Swipe Deck UI that surfaces weighted skill-tag compatibility scores upfront.',
-        'Built responsive React 19 + Tailwind CSS v4 screens for Candidate Discovery, Recruiter Feeds, and the Recharts Admin Dashboard.',
-        'Connected frontend state to Express REST APIs, MySQL (via Sequelize), and JWT-authenticated Socket.io real-time chat.',
-        'Packaged the prototype with Docker Compose and wrote 5 Jest test suites to check core matching and auth flows.'
+        'Translated a Human Interface Design case study into a 17-screen responsive web app with React 19, Vite, Tailwind CSS 4, and Context API.',
+        'Engineered a live desktop/mobile viewport switcher (ViewSwitcher) and stack-based screen navigation (navStack) for dual-viewport prototyping.',
+        'Built itemized PromptPay QR utility billing screens, payment slip verification states, and digital receipt tracking.',
+        'Implemented a maintenance ticketing dashboard with live Resident/Admin role switching.'
       ],
       techStack: [
         'React 19',
-        'Vite 8',
-        'Tailwind CSS v4',
+        'Vite',
+        'Tailwind CSS 4',
+        'Context API',
+        'Responsive UX/UI',
+        'Figma'
+      ],
+      demoUrl: 'https://easydorm-upgrade.vercel.app',
+      githubUrl: 'https://github.com/Chanyut-Benja/EasyDorm-Upgrade'
+    },
+
+    matchwork: {
+      id: 'matchwork',
+      indexLabel: '02 / 03',
+      year: '2026',
+      roleBadge: 'UX/UI & Frontend Dev',
+      badgeClass: 'badge-blue',
+      imageSrc: './assets/matchwork-preview.png',
+      imageAlt: 'MatchWork — Candidate Swipe Deck & Match-Score Indicators UI',
+      images: [
+        {
+          src: './assets/matchwork-preview.png',
+          alt: 'MatchWork — Candidate Discover Swipe Deck with Match-Score Indicators and Skill Tags',
+          caption: 'Candidate Discover: Gesture-Driven SwipeDeck & Match-Score Indicators'
+        },
+        {
+          src: './assets/matchwork-recruiter.png',
+          alt: 'MatchWork — Recruiter Candidate Discovery Feed with Skill-Tag Matching and Filters',
+          caption: 'Recruiter Discover: Skill-Tag Matching, Filters & Mutual-Interest Workflows'
+        },
+        {
+          src: './assets/matchwork-admin.png',
+          alt: 'MatchWork — Admin Analytics Dashboard with Recharts BarChart & PieChart',
+          caption: 'Admin Analytics Dashboard: Data Visualization with Recharts'
+        }
+      ],
+      bannerKicker: 'UX/UI & FRONTEND • REACT 19, EXPRESS.JS, REST APIS & MYSQL',
+      bannerSummary:
+        'A job and candidate matching web platform featuring a gesture-driven card swipe interface (SwipeDeck), live chat interfaces, and an Admin Analytics Dashboard connected to Express.js RESTful APIs and a relational MySQL database.',
+      title: 'MatchWork — Job & Candidate Matching Web Platform',
+      subtitle: 'Interactive Swipe UX, Live Chat Interfaces & Relational MySQL Integration',
+      facts: [
+        { label: 'Role', value: 'UX/UI & Frontend Dev' },
+        { label: 'Frontend', value: 'React 19 + Tailwind CSS 4 + Recharts' },
+        { label: 'Backend & DB', value: 'Node.js + Express.js + REST APIs + MySQL' }
+      ],
+      problem:
+        'Job seekers and part-time applicants often struggle to tell which roles match their actual skills, while recruiters waste time screening mismatched profiles without clear skill-fit indicators.',
+      archHeading: 'Interactive Swipe UX & Frontend–Backend API Integration',
+      architectureIntro:
+        'Designed a gesture-driven card swipe interface (SwipeDeck), live chat UI, and Admin Analytics Dashboard using Recharts, then connected React components to Express.js RESTful APIs and a relational MySQL database.',
+      flowSteps: [
+        {
+          tag: 'STEP 01 • INTERACTIVE SWIPE UX',
+          title: 'SwipeDeck & Match-Score Indicators',
+          desc: 'Designed a gesture-driven card swipe interface (SwipeDeck) surfacing skill-tag match-score indicators so candidates and recruiters can evaluate fit upfront.'
+        },
+        {
+          tag: 'STEP 02 • REAL-TIME MESSAGING UI',
+          title: 'Live Chat & Mutual-Interest Flows',
+          desc: 'Built live chat interfaces unlocked through mutual-interest workflows alongside role-based Candidate, Recruiter, and Admin views.'
+        },
+        {
+          tag: 'STEP 03 • ADMIN ANALYTICS',
+          title: 'Recharts Analytics Dashboard',
+          desc: 'Built an Admin Analytics Dashboard using Recharts to visualize platform activity, skill-tag demand, and matching metrics.'
+        },
+        {
+          tag: 'STEP 04 • API & DATA MODELING',
+          title: 'Express.js REST APIs & MySQL',
+          desc: 'Connected React components to Express.js RESTful APIs and a relational MySQL database supporting user roles, JWT authentication, and skill-tag matching.'
+        }
+      ],
+      highlights: [
+        'Designed a gesture-driven card swipe interface (SwipeDeck) with match-score indicators for intuitive job and candidate discovery.',
+        'Built live chat interfaces and an Admin Analytics Dashboard using Recharts in React 19 and Tailwind CSS 4.',
+        'Connected React components to Node.js / Express.js RESTful APIs with JWT authentication.',
+        'Modeled and integrated a relational MySQL database supporting user roles, skill-tag matching, and mutual-interest workflows.'
+      ],
+      techStack: [
+        'React 19',
+        'Tailwind CSS 4',
         'Node.js',
         'Express.js',
-        'Socket.io',
-        'Sequelize ORM',
-        'MySQL 8.0 / PostgreSQL',
+        'REST APIs',
+        'MySQL',
         'Recharts',
-        'JWT & bcryptjs',
-        'Docker Compose',
+        'JWT Authentication',
         'Jest'
       ],
       demoUrl: 'https://matchwork-demo.onrender.com',
       githubUrl: 'https://github.com/Chanyut-Benja/MatchWork-Prototype'
     },
 
-    easydorm: {
-      id: 'easydorm',
-      indexLabel: '02 / 03',
-      year: '2026',
-      roleBadge: 'Product Design & Web',
-      badgeClass: 'badge-cyan',
-      imageSrc: './assets/easydorm-preview.png',
-      imageAlt: 'EasyDorm Upgrade — Student Home Dashboard & Announcements UI',
-      images: [
-        {
-          src: './assets/easydorm-preview.png',
-          alt: 'EasyDorm Upgrade — Student Home Dashboard with Balance Summary, Quick Actions & Dormitory Announcements',
-          caption: 'Student Home: Balance Summary, Quick Actions & Dormitory Announcements'
-        },
-        {
-          src: './assets/easydorm-billing.png',
-          alt: 'EasyDorm Upgrade — Billing & Payment Screen with Water/Electricity Breakdown',
-          caption: 'Billing & Payment: Water/Electricity Breakdown & PromptPay QR Flow'
-        },
-        {
-          src: './assets/easydorm-admin.png',
-          alt: 'EasyDorm Upgrade — Admin Console (Easy Dorm OPS) with KPI Cards & Slip Verification Queue',
-          caption: 'Admin Console (Easy Dorm OPS): KPIs, Slip Verification & Maintenance Queue'
-        }
-      ],
-      bannerKicker: 'UI/UX CASE STUDY • FIGMA (iOS HIG) & REACT 19 PROTOTYPE',
-      bannerSummary:
-        'A dormitory management prototype evolved from an iOS HIG Figma case study into a responsive React 19 + Tailwind CSS v4 web app for resident billing, PromptPay QR payments, and maintenance tracking.',
-      title: 'EasyDorm — Smart Dormitory System',
-      subtitle: 'iOS HIG Figma Case Study & Responsive React 19 Web Prototype',
-      facts: [
-        { label: 'Role', value: 'Product Designer & Frontend Dev' },
-        { label: 'Design System', value: 'Figma (iOS HIG)' },
-        { label: 'Frontend Prototype', value: 'React 19 + Tailwind CSS v4' }
-      ],
-      problem:
-        'Dormitory residents and admins often deal with paper utility bills and scattered chat messages for repair requests, leading to missed due dates, unclear repair status, and slow manual slip checks.',
-      archHeading: 'UX Requirements, Figma Design & React Prototype',
-      architectureIntro:
-        'Analyzed UX requirements for both residents and dorm admins, designed the component system in Figma following iOS Human Interface Guidelines (HIG), and built a responsive React 19 + Tailwind CSS v4 web prototype.',
-      flowSteps: [
-        {
-          tag: 'STEP 01 • UX REQUIREMENTS',
-          title: 'Resident & Admin Workflow Analysis',
-          desc: 'Identified key pain points for both roles—checking monthly water/electricity bills, submitting repair tickets with photos, and verifying transfer slips.'
-        },
-        {
-          tag: 'STEP 02 • FIGMA & iOS HIG',
-          title: 'UI System & Usability Iteration',
-          desc: 'Designed screens in Figma using iOS HIG spacing, typography, and clear navigation, then added persistent back controls and direct rating buttons after usability review.'
-        },
-        {
-          tag: 'STEP 03 • STUDENT PROTOTYPE',
-          title: 'Billing, PromptPay QR & Repair Flow',
-          desc: 'Built utility breakdown views, PromptPay QR / Mobile Banking payment screens with digital receipts, and a step-by-step repair status tracker.'
-        },
-        {
-          tag: 'STEP 04 • ADMIN & RESPONSIVE UI',
-          title: 'Role Switcher & Adaptive Layout',
-          desc: 'Implemented an Admin OPS view for slip approval and repair queues, plus a live Student/Admin switcher and Desktop/Mobile viewport toggle.'
-        }
-      ],
-      highlights: [
-        'Analyzed resident and admin UX requirements to simplify monthly utility billing and maintenance reporting into clear task flows.',
-        'Designed reusable UI components and screens in Figma following iOS Human Interface Guidelines (HIG) and iterated after usability checks.',
-        'Built the responsive web prototype in React 19 and Tailwind CSS v4 with adaptive Desktop sidebar and Mobile drawer layouts.',
-        'Implemented interactive PromptPay QR payment flows, repair status tracking, and a live Student/Admin role switcher.'
-      ],
-      techStack: [
-        'React 19',
-        'Vite 8',
-        'Tailwind CSS v4',
-        'Figma (iOS HIG)',
-        'Product Design',
-        'UX/UI & Usability Testing',
-        'Lucide Icons',
-        'Adaptive Responsive UI'
-      ],
-      demoUrl: 'https://easydorm-upgrade.vercel.app',
-      githubUrl: 'https://github.com/Chanyut-Benja/EasyDorm-Upgrade'
-    },
-
     subjectn: {
       id: 'subjectn',
       indexLabel: '03 / 03',
-      year: '2024',
-      roleBadge: 'Game Development • Team of 6',
+      year: '2026',
+      roleBadge: 'Game HUD & Systems Dev',
       badgeClass: 'badge-hybrid',
       imageSrc: './assets/subjectn-menu.jpg',
-      imageAlt: 'Subject N: Lab Breakout — Title Screen & Main Menu',
+      imageAlt: 'Lab Breakout — Title Screen & Main Menu',
       images: [
         {
           src: './assets/subjectn-menu.jpg',
-          alt: 'Subject N: Lab Breakout — Title Screen & Main Menu (Play, Skill Tree, Settings, How to Play)',
-          caption: 'Main Menu & Persistent Skill Tree Entry'
+          alt: 'Lab Breakout — Title Screen & Main Menu (Play, Skill Tree, Settings, How to Play)',
+          caption: 'Main Menu & Prerequisite-Based Skill Tree UI Entry'
         },
         {
           src: './assets/subjectn-boss-brute.jpg',
-          alt: 'Subject N: Lab Breakout — Floor 1 Boss Fight against The Brute with combat HUD',
-          caption: 'Floor 1 Boss Encounter: The Brute & Combat HUD'
+          alt: 'Lab Breakout — Boss Fight with Decoupled Boss HUD Interface',
+          caption: 'Event-Driven Boss HUD Interface & Combat Feedback'
         },
         {
           src: './assets/subjectn-boss-stormcaller.jpg',
-          alt: 'Subject N: Lab Breakout — Floor 2 Boss Fight against The Stormcaller with Weapons, Tech Passives, and Research Boons',
-          caption: 'Floor 2 Boss Encounter: The Stormcaller & Modular Augment Loadout'
+          alt: 'Lab Breakout — Boss Encounter with Weapon Evolution & Progression HUD',
+          caption: 'Weapon Evolution & 18-Room Progression Loop'
         }
       ],
-      bannerKicker: 'TEAM OF 6 • 2D ACTION ROGUE-LITE (UNITY & C#)',
+      bannerKicker: 'GAME HUD & SYSTEMS • UNITY 6 (URP 2D), C#, OOP & FSM',
       bannerSummary:
-        'A 2D top-down sci-fi action rogue-lite built in a Team of 6. I focused on designing the gameplay loop, Hades-style boon upgrade mechanics, and writing C# scripts in Unity for skill progression and combat HUD.',
-      title: 'Subject N: Lab Breakout — 2D Action Rogue-lite',
-      subtitle: 'Team of 6 Project • Modular Boon Upgrades, Skill Tree & C# Systems in Unity',
+        'A 2D action roguelite game built in Unity 6 (URP 2D) with C#. I developed decoupled Boss HUD interfaces, a Black Market upgrade shop, and a prerequisite-based skill tree UI driven by clean C# state machines and event listeners.',
+      title: 'Lab Breakout — 2D Action Roguelite Game',
+      subtitle: 'Event-Driven Game HUD, Finite State Machines & 18-Room Progression Loop',
       facts: [
-        { label: 'Role', value: 'Game Systems & C# Dev' },
-        { label: 'Team Size', value: 'Team of 6' },
-        { label: 'Engine', value: 'Unity Engine (C#)' }
+        { label: 'Role', value: 'Game HUD & Systems Dev' },
+        { label: 'Engine & Code', value: 'Unity 6 (URP 2D) + C# + OOP' },
+        { label: 'Architecture', value: 'Finite State Machines & Event Listeners' }
       ],
       problem:
-        'In a 2D action rogue-lite, runs feel repetitive if combat pacing is flat or upgrades only tweak basic numbers. We needed flexible skill and boon mechanics that create varied builds across floors while keeping Unity code easy for a 6-person team to maintain.',
-      archHeading: 'Game Systems Design & C# Implementation',
+        'In a fast-paced 2D action roguelite, tightly coupled combat scripts and UI elements make balancing upgrades and boss encounters difficult across a cross-functional team.',
+      archHeading: 'Event-Driven Game HUD & Progression Systems',
       architectureIntro:
-        'Designed modular upgrade and progression systems in Unity using C# and ScriptableObjects, separating skill data from combat controllers so our 6-person team could test and balance runs without breaking shared scenes.',
+        'Architected decoupled game HUD and progression systems in Unity 6 (URP 2D) using C#, OOP, Finite State Machines, and event listeners—enabling clean collaboration on gameplay mechanics, UI feedback, and weapon evolution.',
       flowSteps: [
         {
-          tag: 'STEP 01 • GAMEPLAY PACING',
-          title: 'Multi-Floor Lab Loop',
-          desc: 'Structured containment-lab floors with escalating enemy waves, room-clear rewards, and boss fights (The Brute and The Stormcaller).'
+          tag: 'STEP 01 • EVENT-DRIVEN HUD',
+          title: 'Decoupled Boss HUD Interfaces',
+          desc: 'Built decoupled Boss HUD interfaces powered by C# event listeners so combat health, phase changes, and visual feedback update cleanly without tight coupling.'
         },
         {
-          tag: 'STEP 02 • BOON MECHANICS',
-          title: 'Randomized In-Run Upgrades',
-          desc: 'Designed and scripted Hades-inspired post-room boon cards in C# that modify attacks, dashes, and passive tech effects during each run.'
+          tag: 'STEP 02 • PROGRESSION UI',
+          title: 'Black Market Shop & Skill Tree',
+          desc: 'Developed a Black Market upgrade shop and a prerequisite-based skill tree UI driven by clean C# Finite State Machines.'
         },
         {
-          tag: 'STEP 03 • SKILL PROGRESSION',
-          title: 'Persistent Skill Point Tree & HUD',
-          desc: 'Built the node-based Skill Tree UI and C# unlock logic for permanent stat upgrades, along with combat HUD indicators for HP and active boons.'
+          tag: 'STEP 03 • GAMEPLAY LOOP',
+          title: '18-Room Progression & Weapon Evolution',
+          desc: 'Collaborated with teammates on gameplay mechanics, UI feedback, and data-driven weapon evolution systems across an 18-room progression loop.'
         },
         {
-          tag: 'STEP 04 • TEAM OF 6 WORKFLOW',
-          title: 'Modular Unity & Git Collaboration',
-          desc: 'Organized ScriptableObjects and Prefabs cleanly across a Team of 6 (programmers and artists) to reduce Git merge conflicts during playtesting.'
+          tag: 'STEP 04 • TEAM COLLABORATION',
+          title: 'Cross-Functional Unity & Git Workflow',
+          desc: 'Structured modular OOP C# scripts and prefabs cleanly to support cross-functional collaboration between developers and artists via Git/GitHub.'
         }
       ],
       highlights: [
-        'Co-developed in a Team of 6, taking ownership of core gameplay systems, boon upgrade mechanics, and in-game HUD UI.',
-        'Wrote C# scripts and ScriptableObject data structures in Unity for randomized room-clear boons and stackable combat modifiers.',
-        'Built the persistent Skill Point Tree UI and prerequisite unlock logic to support meta-progression between runs.',
-        'Iterated on combat pacing, boss encounters, and upgrade balance through team playtesting sessions.'
+        'Built decoupled Boss HUD interfaces driven by clean C# event listeners in Unity 6 (URP 2D).',
+        'Developed a Black Market upgrade shop and prerequisite-based skill tree UI powered by C# Finite State Machines.',
+        'Collaborated across teammates on gameplay mechanics, UI feedback, and data-driven weapon evolution systems.',
+        'Supported an 18-room progression loop using clean Object-Oriented Programming (OOP) principles.'
       ],
       techStack: [
-        'Unity',
+        'Unity 6 (URP 2D)',
         'C#',
-        'Game Systems Architecture',
-        'ScriptableObjects',
-        'Game UI/HUD',
-        'Adobe Illustrator',
-        'Git/GitHub'
+        'OOP',
+        'Finite State Machines',
+        'Event-Driven UI/HUD',
+        'Git / GitHub'
       ],
       githubUrl: 'https://github.com/Chanyut-Benja/lab-breakout-roguelite'
     }
   };
 
-  const PROJECT_ORDER = ['matchwork', 'easydorm', 'subjectn'];
+  const PROJECT_ORDER = ['easydorm', 'matchwork', 'subjectn'];
 
   /* ========================================================================
      2. THEME CONTROLLER (LIGHT #F8FAFC <-> DARK #0B0F19)
